@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Manasvi 🎉</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+    text-align: center;
+    color: #fff;
+}
+
+h1 {
+    font-size: 3.5em;
+    margin-top: 60px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 30px #ff4081; }
+}
+
+p {
+    font-size: 1.3em;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 40px auto;
+    width: 80%;
+    backdrop-filter: blur(10px);
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 30px;
+    background: #ff4081;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e91e63;
+    transform: scale(1.1);
+}
+
+.hidden {
+    display: none;
+}
+
+.heart {
+    position: fixed;
+    top: -10px;
+    font-size: 24px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday Manasvi 🎉</h1>
+
+<div class="card">
+<p>
+Today is not just a birthday.<br>
+Today is the day the world became brighter, kinder, and more beautiful 🌸  
+Because **YOU** were born.
+</p>
+</div>
+
+<div class="card">
+<p>
+Manasvi, you are:
+<br>✨ Strong even when life gets tough  
+<br>✨ Kind even when no one notices  
+<br>✨ Beautiful in ways words can't explain  
+<br>✨ Someone who leaves smiles wherever she goes  
+</p>
+</div>
+
+<div class="card">
+<p>
+May this year bring you:
+<br>🌟 Dreams that come true  
+<br>🌟 Happiness that stays  
+<br>🌟 Success that follows you  
+<br>🌟 Love that never leaves  
+</p>
+</div>
+
+<button onclick="reveal()">Click for a Surprise 💝</button>
+
+<div id="surprise" class="card hidden">
+<h2>💖 A Special Message 💖</h2>
+<p>
+No matter where life takes you,<br>
+Always remember —  
+You matter.  
+You are loved.  
+And this world is lucky to have **Manasvi** in it 💫
+</p>
+<p>
+May you always smile like today,  
+and may life always be gentle with your heart 💕
+</p>
+</div>
+
+<audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function reveal() {
+    document.getElementById("surprise").classList.remove("hidden");
+}
+
+// Falling hearts
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}, 300);
+</script>
+
+</body>
+</html>
